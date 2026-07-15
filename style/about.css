@@ -1,0 +1,96 @@
+body {
+  background-color: #008080;
+}
+
+#navigation-window {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+}
+
+#welcome-window {
+  width: 350px;
+  position: absolute;
+  left: 16%;
+  top: 30%;
+}
+
+#contact-window {
+  position: absolute;
+  left: 8%;
+  top: 6%;
+}
+
+#welcome {
+  font-size: 8pt;
+  font-family: "MS Sans Serif", "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 11px;
+  margin: 4px;
+}
+
+#contact {
+  padding-left: 6px;
+}
+
+#bottom {
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+#bottom .window {
+  display: flex;
+  height: 28px;
+}
+
+#bottom img {
+  height: 24px;
+  width: auto;
+  margin-top: 2px;
+}
+
+#start {
+  width: 54px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-family: "Pixelated MS Sans Serif";
+  font-weight: bold;
+  margin-right: 2px;
+}
+
+#start-icon {
+  height: 22px;
+  margin: 0px;
+}
+
+img {
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+#right {
+  height: 100%;
+  display: flex;
+  margin-left: auto;
+}
+#right img {
+  margin-top: 4px;
+  height: 20px;
+  width: auto;
+}
+#right .field-border-disabled {
+  display: flex;
+}
+
+.time {
+  font-family: "Pixelated MS Sans Serif";
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  margin-left: 4px;
+  margin-right: 10px;
+}
