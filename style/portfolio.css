@@ -1,5 +1,5 @@
 :root {
-  --background: #212529;
+  --background: #000000;
   --background2: #191c1ff2;
   --text: #dee2e6;
   --text2: #e9eff5;
@@ -13,7 +13,7 @@ body {
   font-family: helvetica;
 }
 
-ul {
+.header ul {
   list-style-type: none;
   margin-left: 5%;
   margin-top: 0;
@@ -23,11 +23,11 @@ ul {
 
 }
 
-ul li {
+.header ul li {
   float: left;
 }
 
-ul li a {
+.header ul li a {
   display: block;
   text-align: center;
   padding: 1vh 1vh;
@@ -37,12 +37,12 @@ ul li a {
   color: var(--text);
 }
 
-ul li a:hover {
+.header ul li a.this {
   text-decoration: underline;
   text-decoration-thickness: 0.3vh;
 }
 
-ul li a:active {
+.header ul li a:hover {
   text-decoration: underline;
   text-decoration-thickness: 0.3vh;
 }
@@ -57,14 +57,14 @@ ul li a:active {
 
 .header {
   width: 100%;
-  height: 6vh;
+  height: 10vh;
   position: fixed;
-  top 0;
+  top: 0vh;
   background-color: var(--background);
   z-index: 2;
 }
 .footer {
-  background-color: #05f709;
+  background-color: #05f70900;
   z-index: 2;
   width: 100%;
   height: 5vh;
@@ -79,13 +79,13 @@ ul li a:active {
 }
 .shows {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
   grid-area: shows;
   align-content: start;
   justify-content: start;
   gap: 0;
   background-color: var(--background);
-  margin-top: 6vh;
+  margin-top: 10vh;
 }
 .shows img {
 }
